@@ -1,15 +1,21 @@
-1. ### [Why this tool exists?](Why-this-tool-exist%3F)
+### [Why this tool exists?](Why-this-tool-exist%3F)
 
-2. ### [Basic Usage](Basic-Usage)
+### [Installation](Installation)
 
-3. ### [Guide](Guide)
+  - ### [Install Dependencies](Installation#install-dependencies)
 
-   - ### [Linux](Guide#Linux)
+  - ### [Install `bilibili-extractor`](Installation#install-bilibili-extractor)
 
-   - ### [Android](Guide#android-rooted)
+### [Basic Usage](Basic-Usage)
 
-4. ### [Subcomands](Subcommands)
+### [Guide](Guide)
 
-   - ### [List](Subcommands#List)
+  - ### [Linux](Guide#Linux)
 
-   - ### [Compile](Subcommands#Compile)
+  - ### [Android](Guide#android-rooted)
+
+### [Subcomands](Subcommands)
+
+  - ### [List](Subcommands#List)
+
+  - ### [Compile](Subcommands#Compile)
