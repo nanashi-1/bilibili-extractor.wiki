@@ -1,15 +1,15 @@
-1. [Why this tool exists?](Why-this-tool-exist%3F)
+1. ### [Why this tool exists?](Why-this-tool-exist%3F)
 
-2. [Basic Usage](Basic-Usage)
+2. ### [Basic Usage](Basic-Usage)
 
-3. [Guide](Guide)
+3. ### [Guide](Guide)
 
-   - [Linux](Guide#Linux)
+   - ### [Linux](Guide#Linux)
 
-   - [Android](Guide#android-rooted)
+   - ### [Android](Guide#android-rooted)
 
-4. [Subcomands](Subcommands)
+4. ### [Subcomands](Subcommands)
 
-   - [List](Subcommands#List)
+   - ### [List](Subcommands#List)
 
-   - [Compile](Subcommands#Compile)
+   - ### [Compile](Subcommands#Compile)
